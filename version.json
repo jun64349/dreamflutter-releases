@@ -1,0 +1,14 @@
+{
+    "versionCode":  3,
+    "versionName":  "1.0.0-preview3",
+    "minSupportedVersion":  1,
+    "apkUrl":  "https://dreamflutter.xyz/dl/v1.0.0-preview3/DreamFlutterMobile-v1.0-preview3-release.apk",
+    "fallbackApkUrls":  [
+                            "https://github.com/jun64349/dreamflutter-releases/releases/download/v1.0.0-preview3/DreamFlutterMobile-v1.0-preview3-release.apk"
+                        ],
+    "sha256":  "ec5588fcd26bbd92332b0201edfbdef5447fa2c04a5d880091b5e865ab2449bb",
+    "apkSizeBytes":  71299503,
+    "publishedAt":  "2026-11-30T14:15:13+08:00",
+    "changelog":  "1. 新增每 12 小时自动本地备份，聊天图片与客户资料升级不断档\n2. 新增应用内「使用指南与提问技巧」，支持一键复制清晰提问范例\n3. 优化流式回复立即停止按钮与 AI 连接自检体验\n4. 完善家人离线激活码与应用内一键检查更新通道",
+    "releaseNotesUrl":  "https://dreamflutter.xyz/#changelog"
+}
